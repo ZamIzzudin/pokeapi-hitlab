@@ -1,0 +1,21 @@
+{
+  "name": "pokeapi-clean",
+  "version": "1.0.0",
+  "description": "Pokemon API starter live coding — semua endpoint siap kecuali add & edit pokemon",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

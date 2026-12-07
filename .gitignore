@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+# file database sqlite (dibuat saat runtime)
+data/*
+!data/.gitkeep
+
+# file gambar upload (dibuat saat runtime)
+uploads/*
+!uploads/.gitkeep
